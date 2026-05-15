@@ -9,6 +9,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight, ChevronRight, Menu, ShoppingBag } from "lucide-react";
 import { CartPanel } from "@/components/CartPanel";
 import { collections, products } from "@/lib/products";
+import { assetPath } from "@/lib/paths";
 
 const HandbagScene = dynamic(
   () => import("@/components/HandbagScene").then((mod) => mod.HandbagScene),
@@ -131,7 +132,7 @@ export function HomePage() {
 
       <section className="hero relative flex min-h-screen items-center overflow-hidden px-5 pb-24 pt-32 sm:px-8">
         <img
-          src="/images/elane-hero.png"
+          src={assetPath("/images/elane-hero.png")}
           alt="ELANE black luxury handbag campaign"
           data-image-parallax
           className="cinematic-image absolute inset-0 h-[118%] w-full object-cover object-[68%_42%] opacity-75"
@@ -180,7 +181,7 @@ export function HomePage() {
           >
             <div className="absolute right-0 top-8 h-[72%] w-[82%] overflow-hidden border border-champagne/20 bg-black/25 shadow-glow backdrop-blur-sm image-sheen">
               <img
-                src="/images/elane-campaign.png"
+                src={assetPath("/images/elane-campaign.png")}
                 alt="ELANE evening handbag campaign"
                 data-float-image
                 className="cinematic-image h-full w-full object-cover object-center opacity-85"
@@ -238,7 +239,7 @@ export function HomePage() {
 
           <div data-reveal className="image-sheen relative mb-5 h-[58vh] min-h-[420px] overflow-hidden luxury-border">
             <img
-              src="/images/elane-collection.png"
+              src={assetPath("/images/elane-collection.png")}
               alt="ELANE luxury handbag collection"
               data-image-parallax
               className="cinematic-image absolute inset-0 h-[118%] w-full object-cover object-center"
@@ -266,7 +267,7 @@ export function HomePage() {
               >
                 <div className="image-sheen absolute inset-x-5 top-5 h-80 overflow-hidden bg-black">
                   <img
-                    src={index === 1 ? "/images/elane-campaign.png" : index === 2 ? "/images/elane-atelier.png" : "/images/elane-collection.png"}
+                    src={assetPath(index === 1 ? "/images/elane-campaign.png" : index === 2 ? "/images/elane-atelier.png" : "/images/elane-collection.png")}
                     alt={`${product.name} handbag editorial`}
                     data-float-image
                     className="cinematic-image h-full w-full object-cover transition duration-700 group-hover:scale-110"
@@ -304,7 +305,7 @@ export function HomePage() {
             </h2>
             <div className="image-sheen relative mt-10 h-[520px] overflow-hidden luxury-border">
               <img
-                src="/images/elane-atelier.png"
+                src={assetPath("/images/elane-atelier.png")}
                 alt="ELANE atelier craftsmanship"
                 data-image-parallax
                 className="cinematic-image absolute inset-0 h-[116%] w-full object-cover object-center"
@@ -344,7 +345,7 @@ export function HomePage() {
                 className="group image-sheen relative flex min-h-[420px] items-end overflow-hidden bg-[#0d0c0b] p-7 luxury-border"
               >
                 <img
-                  src={index % 2 === 0 ? "/images/elane-collection.png" : "/images/elane-campaign.png"}
+                  src={assetPath(index % 2 === 0 ? "/images/elane-collection.png" : "/images/elane-campaign.png")}
                   alt={`${collection} ELANE collection`}
                   data-float-image
                   className="cinematic-image absolute inset-0 h-full w-full object-cover opacity-75 transition duration-700 group-hover:scale-110 group-hover:opacity-100"
@@ -365,7 +366,7 @@ export function HomePage() {
       <section className="px-5 pb-12 pt-20 sm:px-8">
         <div data-reveal className="image-sheen relative mx-auto flex min-h-[72vh] max-w-7xl flex-col justify-between overflow-hidden p-8 luxury-border sm:p-12 lg:p-16">
           <img
-            src="/images/elane-campaign.png"
+            src={assetPath("/images/elane-campaign.png")}
             alt="ELANE private salon campaign"
             data-image-parallax
             className="cinematic-image absolute inset-0 h-[116%] w-full object-cover object-center opacity-80"

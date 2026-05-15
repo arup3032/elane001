@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Minus, Plus, ShoppingBag, X } from "lucide-react";
+import { assetPath } from "@/lib/paths";
 
 type CartPanelProps = {
   open: boolean;
@@ -34,7 +35,7 @@ export function CartPanel({ open, onClose }: CartPanelProps) {
       <div className="flex-1 py-6">
         <div className="flex gap-4">
           <img
-            src="/images/elane-collection.png"
+            src={assetPath("/images/elane-collection.png")}
             alt="Nocturne 32 handbag"
             className="h-24 w-24 shrink-0 object-cover object-left shadow-glow"
           />

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft, CreditCard, Lock, ShieldCheck, Truck } from "lucide-react";
+import { assetPath } from "@/lib/paths";
 
 export default function CheckoutPage() {
   return (
@@ -71,7 +72,7 @@ export default function CheckoutPage() {
             <h2 className="font-display text-3xl">Order Summary</h2>
             <div className="mt-8 flex gap-4 border-b border-white/10 pb-8">
               <img
-                src="/images/elane-collection.png"
+                src={assetPath("/images/elane-collection.png")}
                 alt="Nocturne 32 handbag"
                 className="h-28 w-28 shrink-0 object-cover object-left shadow-glow"
               />

@@ -2,6 +2,8 @@
 node_modules
 dist
 .env*
+.DS_Store
+out 2/
 *.tsbuildinfo
 npm-debug.log*
 yarn-debug.log*
